@@ -9,6 +9,7 @@ Backend and AI engineer in Bengaluru. I build AI agents that act on real systems
 - **[Metabase](https://github.com/metabase/metabase/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): serialization fixes, so exports keep entities whose names start with a dot, and work on Windows.
 - **[clojure-lsp](https://github.com/clojure-lsp/clojure-lsp/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixed the inline-symbol refactoring crashing on destructured bindings.
 - **[reitit](https://github.com/metosin/reitit/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixed the Pedestal integration so reitit's router replaces Pedestal's instead of the wrong interceptor.
+- **[Malli](https://github.com/metosin/malli/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixed functions with keyword arguments (`& {:keys [...]}`) failing schema validation when called without them.
 
 [All my pull requests to other projects →](https://github.com/search?q=author%3Asuvvvv+is%3Apr+-user%3Asuvvvv&type=pullrequests)
 
