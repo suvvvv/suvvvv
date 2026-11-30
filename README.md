@@ -1,73 +1,36 @@
+# Suvarna Sanapathi
 
+Backend and AI engineer in Bengaluru. I build AI agents that act on real systems safely, and I contribute to open source in Go, Clojure and TypeScript.
 
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Suvarna</h1>
-<h3 align="center">I'm a passionate computer science student from india</h3>
+## Open source
 
+- **[Supabase Auth](https://github.com/supabase/auth/pulls?q=is%3Apr+author%3Asuvvvv)** (Go): fixed a crash in LinkedIn OIDC sign-in ([#2807](https://github.com/supabase/auth/pull/2807), merged), plus fixes for OTP verification, WebAuthn, MFA and OIDC in review.
+- **[OneUptime](https://github.com/OneUptime/oneuptime/pulls?q=is%3Apr+author%3Asuvvvv)** (TypeScript): 23 merged pull requests adding about 3,800 lines of unit tests to the open-source observability platform.
+- **[Metabase](https://github.com/metabase/metabase/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): serialization fixes, so exports keep entities whose names start with a dot, and work on Windows.
+- **[clojure-lsp](https://github.com/clojure-lsp/clojure-lsp/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixed the inline-symbol refactoring crashing on destructured bindings.
+- **[reitit](https://github.com/metosin/reitit/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixed the Pedestal integration so reitit's router replaces Pedestal's instead of the wrong interceptor.
 
-## 🙋‍♂️ About Me
+[All my pull requests to other projects →](https://github.com/search?q=author%3Asuvvvv+is%3Apr+-user%3Asuvvvv&type=pullrequests)
 
-- 🔭 I’m currently working on **color password authentication project**
+## Work
 
-- 🌱 I’m currently learning **Data Structures and Algorithms.**
+Software Engineer 2 at Vedantu, where I went from intern in 2022:
 
-- 👯 I’m looking to collaborate on **web development projects**
+- **Cortex**: an AI agent system for on-call engineers, with per-user permissions, human approval before production changes, an audit log and evals. It cut incident triage from 45 minutes to 7.
+- **Anton**: developer automation across 40+ microservices, with webhook de-duplication and retries. It saves about 40 engineer-hours a week.
+- Backend services in Java/Spring Boot and Python/FastAPI, and front ends in Next.js and React Native.
 
-- 📫 How to reach me **suvarnasanapathi2001@gmail.com**
+## Projects
 
-- ⚡ Fun fact **I sleep alot**
+- **[Proof of Forgetting](https://github.com/suvvvv/proof-of-forgetting)**: an AI agent that deletes a user's data on request, blocks prompt injection on the way out, and proves the deletion. [Live demo](https://proof-of-forgetting.onrender.com).
+- **[Recourse](https://github.com/suvvvv/recourse)**: tells consumers whether a complaint against their bank is worth filing, from 499,201 CFPB complaints, with BigQuery and Gemini agents. Top 100 at Google Cloud's Patchamomma 2026.
+- **[ProofGap AI](https://github.com/suvvvv/proofgap-ai)**: an incident-evidence planner for manufacturing, built for AI Builder Cup 2026.
+- **[Cascade](https://github.com/suvvvv/cascade)**: a workflow-first programming language with built-in concurrency that compiles to JavaScript.
 
-## 🚀 Languages and Tools:
+## Stack
 
-<p align="left"> 
-    <a href="https://github.com/" target=" blank"><img src="https://img.icons8.com/color/48/undefined/git.png"/></a>
-    <a href="https://cplusplus.com/" target=" blank"><img src="https://img.icons8.com/color/48/undefined/c-plus-plus-logo.png"/></a>
-    <a href="https://www.java.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png"/> </a>
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://img.icons8.com/color/48/000000/javascript.png"/> </a> 
-    <a href="https://www.w3.org/html/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/html-5.png"/> </a> 
-    <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/css3.png"/> </a> 
-    <a href="https://getbootstrap.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/bootstrap.png"/> </a> 
-    <a href="https://www.python.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/python.png"/> </a> 
-    <a style="padding-right:8px;" href="https://www.mysql.com/" target="_blank"> <img src="https://img.icons8.com/fluent/50/000000/mysql-logo.png"/> </a>
-</p>
+Go · Python · Java · TypeScript · Clojure · PostgreSQL · MongoDB · Redis · Kafka · Kubernetes · AWS · GCP · LLM agents and evals
 
-<!-- [![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#)  [![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#) [![Typescript Badge](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](#) [![Nodejs Badge](https://img.shields.io/badge/-Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)](#) [![GraphQL Badge](https://img.shields.io/badge/-GraphQl-e535ab?style=for-the-badge&labelColor=black&logo=node.js&logoColor=e535ab)](#) -->
-<br/>
+## Contact
 
-<p align="center">
-    <a href="https://github.com/Suvvvv/github-readme-streak-stats">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="suvvvv's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=suvvvv&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0"/>
-    </a>
-</p>
-
-## 📊 My Github Stats
-
-  <br/>
-    <a href="https://github.com/Suvvvv/github-readme-stats"><img alt="suvvvv's Github Stats" src="https://github-readme-stats.vercel.app/api?username=Suvvvv&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <a href="https://github.com/Suvvvv/github-readme-stats"><img alt="suvvvv's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suvvvv&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <br/>
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
-
-
-<br/>
-<br/>
-
-<a href="https://github.com/Suvvvv/github-readme-activity-graph"><img alt="suvvvv's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=Suvvvv&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" /></a>
-
-<br/>
-<br/>
-
-## Connect with me:
-<p align="left">
-
-<a href = "https://www.linkedin.com/in/sanapathi-suvarna-a08097190/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>
-
-<a href = "https://www.instagram.com/suvarna_sanapathi/"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
-</a>
-
-</p>
-
-## ❤ Views and Followers
-<a href="https://github.com/Meghna-DAS/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=Suvvvv">
-</a>
-<a href="https://github.com/Suvvvv?tab=followers"><img src="https://img.shields.io/github/followers/Suvvvv?label=Followers&style=social" alt="GitHub Badge"></a>
+[LinkedIn](https://www.linkedin.com/in/suvarna-sanapathi-a08097190/) · suvarnasanapathi2001@gmail.com
