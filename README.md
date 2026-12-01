@@ -1,16 +1,18 @@
 # Suvarna Sanapathi
 
-Backend and AI engineer in Bengaluru. I build AI agents that act on real systems safely, and I contribute to open source in Go, Clojure and TypeScript.
+Backend and AI engineer in Bengaluru. I build AI agents that act on real systems safely, and I contribute to open source in Go, Java, Clojure and TypeScript.
 
 ## Open source
 
+- **[NATS Server](https://github.com/nats-io/nats-server/pulls?q=is%3Apr+author%3Asuvvvv)** (Go): fixed the CPU usage that `/varz` reports on Windows being capped at 100% on multi-core machines ([#8968](https://github.com/nats-io/nats-server/pull/8968), merged).
 - **[Supabase Auth](https://github.com/supabase/auth/pulls?q=is%3Apr+author%3Asuvvvv)** (Go): fixed a crash in LinkedIn OIDC sign-in ([#2807](https://github.com/supabase/auth/pull/2807), merged), plus fixes for OTP verification, WebAuthn, MFA and OIDC in review.
 - **[OneUptime](https://github.com/OneUptime/oneuptime/pulls?q=is%3Apr+author%3Asuvvvv)** (TypeScript): 23 merged pull requests adding about 3,800 lines of unit tests to the open-source observability platform.
-- **[Metabase](https://github.com/metabase/metabase/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): serialization fixes, so exports keep entities whose names start with a dot, work on Windows, and can be imported when they carry large custom images.
+- **[Metabase](https://github.com/metabase/metabase/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): serialization fixes, so exports keep entities whose names start with a dot, work on Windows, can be imported when they carry large custom images, and keep column names like "metric" in visualization settings.
+- **[JBang](https://github.com/jbangdev/jbang/pulls?q=is%3Apr+author%3Asuvvvv)** (Java): made concurrent downloads of the same URL safe, so parallel JBang processes, for example in CI, no longer break the download cache. Tested on macOS and Windows.
+- **[React Spectrum](https://github.com/adobe/react-spectrum/pulls?q=is%3Apr+author%3Asuvvvv)** (TypeScript, React): fixed TokenField throwing, or hanging the page, on triple click when the selection is outside the field.
 - **[clojure-lsp](https://github.com/clojure-lsp/clojure-lsp/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixes for the inline-symbol refactoring crashing on destructured bindings, renaming a `deftype` garbling the code, and destructure-keys binding two keys to the same local.
 - **[reitit](https://github.com/metosin/reitit/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixed the Pedestal integration so reitit's router replaces Pedestal's instead of the wrong interceptor (approved by the maintainer).
 - **[Malli](https://github.com/metosin/malli/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixed functions with keyword arguments (`& {:keys [...]}`) failing schema validation when called without them.
-- **[CIDER](https://github.com/search?q=author%3Asuvvvv+is%3Apr+org%3Aclojure-emacs&type=pullrequests)** (Clojure): fixes in cider-nrepl, the nREPL middleware behind CIDER: `cider/get-state` never replying, and the profiling summary failing when nothing has been profiled yet.
 
 [All my pull requests to other projects →](https://github.com/search?q=author%3Asuvvvv+is%3Apr+-user%3Asuvvvv&type=pullrequests)
 
