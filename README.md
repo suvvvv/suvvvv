@@ -16,7 +16,7 @@ Backend and AI engineer in Bengaluru. I build AI agents that act on real systems
 - **[react-admin](https://github.com/marmelab/react-admin/pulls?q=is%3Apr+author%3Asuvvvv)** (React, TypeScript): fixed list default filters being ignored when the URL has unrelated query parameters.
 - **[ZITADEL](https://github.com/zitadel/zitadel/pulls?q=is%3Apr+author%3Asuvvvv)** (Next.js): fixed how screen readers announce the sign-up page's authentication method choice.
 - **[clojure-lsp](https://github.com/clojure-lsp/clojure-lsp/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixes for the inline-symbol refactoring crashing on destructured bindings, renaming a `deftype` garbling the code, and destructure-keys binding two keys to the same local.
-- **[reitit](https://github.com/metosin/reitit/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixed the Pedestal integration so reitit's router replaces Pedestal's instead of the wrong interceptor (approved by the maintainer).
+- **[reitit](https://github.com/metosin/reitit/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixed the Pedestal integration so reitit's router replaces Pedestal's instead of the wrong interceptor ([#814](https://github.com/metosin/reitit/pull/814), merged).
 - **[Malli](https://github.com/metosin/malli/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixed functions with keyword arguments (`& {:keys [...]}`) failing schema validation when called without them.
 
 [All my pull requests to other projects →](https://github.com/search?q=author%3Asuvvvv+is%3Apr+-user%3Asuvvvv&type=pullrequests)
