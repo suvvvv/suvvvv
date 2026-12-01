@@ -1,6 +1,8 @@
 # Suvarna Sanapathi
 
-Backend and AI engineer in Bengaluru. I build AI agents that act on real systems safely, and I contribute to open source in Go, Java, Clojure and TypeScript.
+Backend and AI engineer in Bengaluru. I build AI agents that act on real systems safely, and I contribute to open source.
+
+**Open to remote software engineering roles.** Reach me on [LinkedIn](https://www.linkedin.com/in/suvarna-sanapathi-a08097190/) or at suvarnasanapathi2001@gmail.com.
 
 ## Open source
 
@@ -33,7 +35,7 @@ Software Engineer 2 at Vedantu, where I went from intern in 2022:
 
 ## Stack
 
-Go · Python · Java · TypeScript · Clojure · PostgreSQL · MongoDB · Redis · Kafka · Kubernetes · AWS · GCP · LLM agents and evals
+Go · Python · Java · Spring Boot · TypeScript · React · Next.js · Clojure · PostgreSQL · MongoDB · Redis · Kafka · Kubernetes · AWS · GCP · LLM agents and evals
 
 ## Contact
 
