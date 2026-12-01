@@ -10,7 +10,7 @@ Backend and AI engineer in Bengaluru. I build AI agents that act on real systems
 - **[clojure-lsp](https://github.com/clojure-lsp/clojure-lsp/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixes for the inline-symbol refactoring crashing on destructured bindings, and for renaming a `deftype` garbling the code.
 - **[reitit](https://github.com/metosin/reitit/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixed the Pedestal integration so reitit's router replaces Pedestal's instead of the wrong interceptor (approved by the maintainer).
 - **[Malli](https://github.com/metosin/malli/pulls?q=is%3Apr+author%3Asuvvvv)** (Clojure): fixed functions with keyword arguments (`& {:keys [...]}`) failing schema validation when called without them.
-- **[CIDER](https://github.com/search?q=author%3Asuvvvv+is%3Apr+org%3Aclojure-emacs&type=pullrequests)** (Clojure): fixes in cider-nrepl and orchard, the nREPL middleware behind CIDER: `cider/get-state` never replying, the profiling summary failing when empty, and profiling turning maps and multimethods into functions.
+- **[CIDER](https://github.com/search?q=author%3Asuvvvv+is%3Apr+org%3Aclojure-emacs&type=pullrequests)** (Clojure): fixes in cider-nrepl, the nREPL middleware behind CIDER: `cider/get-state` never replying, and the profiling summary failing when nothing has been profiled yet.
 
 [All my pull requests to other projects →](https://github.com/search?q=author%3Asuvvvv+is%3Apr+-user%3Asuvvvv&type=pullrequests)
 
