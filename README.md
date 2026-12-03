@@ -24,14 +24,6 @@ Backend and AI engineer in Bengaluru. I build AI agents that act on real systems
 
 [All my pull requests to other projects →](https://github.com/search?q=author%3Asuvvvv+is%3Apr+-user%3Asuvvvv&type=pullrequests)
 
-## Work
-
-Software Engineer 2 at Vedantu, where I went from intern in 2022:
-
-- **Cortex**: an AI agent system for on-call engineers, with per-user permissions, human approval before production changes, an audit log and evals. It cut incident triage from 45 minutes to 7.
-- **Anton**: developer automation across 40+ microservices, with webhook de-duplication and retries. It saves about 40 engineer-hours a week.
-- Backend services in Java/Spring Boot and Python/FastAPI, and front ends in Next.js and React Native.
-
 ## Projects
 
 - **[Proof of Forgetting](https://github.com/suvvvv/proof-of-forgetting)**: an AI agent that deletes a user's data on request, blocks prompt injection on the way out, and proves the deletion. [Live demo](https://proof-of-forgetting.onrender.com).
