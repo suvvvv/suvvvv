@@ -2,6 +2,8 @@
 
 Backend and AI engineer in Bengaluru. I build AI agents that act on real systems safely, and I contribute to open source.
 
+**Open to remote software engineering roles.** Reach me on [LinkedIn](https://www.linkedin.com/in/suvarna-sanapathi-a08097190/) or at suvarnasanapathi2001@gmail.com.
+
 ## Open source
 
 - **[Hibernate ORM](https://github.com/hibernate/hibernate-orm/pulls?q=is%3Apr+author%3Asuvvvv)** (Java): four fixes merged by the project lead: second-level cache hits skipping `Interceptor#instantiate` ([#14217](https://github.com/hibernate/hibernate-orm/pull/14217)), `@MappedSuperclass` queries returning entities twice ([#14221](https://github.com/hibernate/hibernate-orm/pull/14221)), a crash in `treat()` queries on element collections ([#14223](https://github.com/hibernate/hibernate-orm/pull/14223)) and `@OneToMany` collections mapped by an `@Any` ignoring the discriminator values of the owner's subclasses ([#14236](https://github.com/hibernate/hibernate-orm/pull/14236)); a fix for database snapshots of embeddables and `@Any` attributes is in review.
