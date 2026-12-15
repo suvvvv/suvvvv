@@ -14,17 +14,21 @@ If you build or test coding agents, I'd love to hear how you check your tasks. I
 
 ## Open source
 
-43 merged pull requests in other people's projects. Some of them:
+55 merged pull requests in other people's projects. Some of them:
 
 | Project | What I fixed |
 |---|---|
-| [Hibernate ORM](https://github.com/hibernate/hibernate-orm/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (Java) | 7 fixes, including [queries that returned entities twice](https://github.com/hibernate/hibernate-orm/pull/14221) |
+| [Hibernate ORM](https://github.com/hibernate/hibernate-orm/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (Java) | 8 fixes, including [queries that returned entities twice](https://github.com/hibernate/hibernate-orm/pull/14221) |
+| [SmallRye Reactive Messaging](https://github.com/smallrye/smallrye-reactive-messaging/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (Java) | 2 fixes in the RabbitMQ connector, including [custom failure strategies that stopped working in 5.0](https://github.com/smallrye/smallrye-reactive-messaging/pull/3667) |
+| [JBang](https://github.com/jbangdev/jbang/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (Java) | 2 fixes, including [parallel downloads of the same file breaking the cache](https://github.com/jbangdev/jbang/pull/2790) |
+| [Embabel](https://github.com/embabel/embabel-agent/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (AI agents, Java) | 2 fixes in the tool loop, including [tool calls skipped before a direct result](https://github.com/embabel/embabel-agent/pull/2310) |
+| [A2A Java SDK](https://github.com/a2aproject/a2a-java/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (AI agents) | 2 fixes, including [streaming on Quarkus 4](https://github.com/a2aproject/a2a-java/pull/1383) |
+| [LangGraph4j](https://github.com/langgraph4j/langgraph4j/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (AI agents) | 3 fixes to how an agent's state is updated |
+| [Weaviate Java client](https://github.com/weaviate/java-client/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) | 2 fixes, including [search filters that were ignored](https://github.com/weaviate/java-client/pull/651) |
 | [Supabase Auth](https://github.com/supabase/auth/pull/2807) (Go) | A crash when LinkedIn sign-in gives no email address |
 | [NATS Server](https://github.com/nats-io/nats-server/pull/8968) (Go) | CPU use on Windows was never reported above 100%, even with several cores |
-| [A2A Java SDK](https://github.com/a2aproject/a2a-java/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (AI agents) | 2 fixes, including [streaming on Quarkus 4](https://github.com/a2aproject/a2a-java/pull/1383) |
-| [LangGraph4j](https://github.com/langgraph4j/langgraph4j/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (AI agents) | 2 fixes for removing values from an agent's state |
-| [JBang](https://github.com/jbangdev/jbang/pull/2790) (Java) | Parallel downloads of the same file broke the cache |
-| [react-admin](https://github.com/marmelab/react-admin/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (TypeScript) | 3 fixes, including [default filters being ignored](https://github.com/marmelab/react-admin/pull/11491) |
+| [React Spectrum](https://github.com/adobe/react-spectrum/pull/11119) (Adobe, TypeScript) | A crash on triple-click in an empty token field |
+| [react-admin](https://github.com/marmelab/react-admin/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (TypeScript) | 4 fixes, including [default filters being ignored](https://github.com/marmelab/react-admin/pull/11491) |
 | [OneUptime](https://github.com/OneUptime/oneuptime/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (TypeScript) | 23 pull requests, about 3,800 lines of unit tests |
 
 [See all my pull requests](https://github.com/search?q=author%3Asuvvvv+is%3Apr+-user%3Asuvvvv&type=pullrequests)
