@@ -1,24 +1,24 @@
 # Suvarna Sanapathi
 
-Software engineer in Bengaluru. I build AI agents, and tools that check whether they really work.
+Software engineer in Bengaluru. I build AI agents, and taskvet, a tool that checks whether the tests behind AI benchmarks can tell a right answer from a wrong one.
 
 ## taskvet
 
 **[taskvet](https://github.com/suvvvv/taskvet)** finds coding-agent tasks where a wrong solution still gets full marks. It plants small bugs in the correct solution and checks whether the tests notice.
 
-- **34 benchmark tasks checked:** in at least 7, a wrong solution passes every test. In one, code that says three kings beat a straight is scored as correct. [Read the study](https://github.com/suvvvv/taskvet/blob/main/studies/polyglot-python.md)
-- **Terminal-Bench:** it led me to a bug in a task's reference solution ([report](https://github.com/harbor-framework/terminal-bench/issues/2954), open)
-- **Try it:** `pip install taskvet`
+- **9 public benchmarks with problems found and reported**, including Terminal-Bench, FrontierSWE v2, SkillsBench, FeatBench and Hugging Face's Repo2RLEnv. [See the findings](https://github.com/suvvvv/taskvet#what-it-has-found)
+- **swe-task-bench:** after taskvet's audit, 4 saved AI attempts flipped from "resolved" to failed, and the maintainer [credits taskvet](https://github.com/Rashed-AlAmin/swe-task-bench#test-strength-audit-taskvet)
+- **Try it:** `pip install taskvet`, or the [GitHub Action](https://github.com/marketplace/actions/taskvet) on every task pull request
 
-If you build or test coding agents, I'd love to hear how you check your tasks. I can also check 5 of your Python tasks for free: [suvarnasanapathi2001@gmail.com](mailto:suvarnasanapathi2001@gmail.com)
+If you build benchmark tasks or RL environments, I'd like to check some of yours: [suvarnasanapathi2001@gmail.com](mailto:suvarnasanapathi2001@gmail.com)
 
 ## Open source
 
-55 merged pull requests in other people's projects. Some of them:
+56 merged pull requests in other people's projects. Some of them:
 
 | Project | What I fixed |
 |---|---|
-| [Hibernate ORM](https://github.com/hibernate/hibernate-orm/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (Java) | 8 fixes, including [queries that returned entities twice](https://github.com/hibernate/hibernate-orm/pull/14221) |
+| [Hibernate ORM](https://github.com/hibernate/hibernate-orm/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (Java) | 9 fixes, including [queries that returned entities twice](https://github.com/hibernate/hibernate-orm/pull/14221) |
 | [SmallRye Reactive Messaging](https://github.com/smallrye/smallrye-reactive-messaging/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (Java) | 2 fixes in the RabbitMQ connector, including [custom failure strategies that stopped working in 5.0](https://github.com/smallrye/smallrye-reactive-messaging/pull/3667) |
 | [JBang](https://github.com/jbangdev/jbang/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (Java) | 2 fixes, including [parallel downloads of the same file breaking the cache](https://github.com/jbangdev/jbang/pull/2790) |
 | [Embabel](https://github.com/embabel/embabel-agent/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (AI agents, Java) | 2 fixes in the tool loop, including [tool calls skipped before a direct result](https://github.com/embabel/embabel-agent/pull/2310) |
@@ -41,6 +41,6 @@ If you build or test coding agents, I'd love to hear how you check your tasks. I
 
 ## Contact
 
-Open to software engineering roles, in Bengaluru or remote.
+Open to roles in AI evals, RL environments and agent infrastructure, remote or in Bengaluru.
 
 [LinkedIn](https://www.linkedin.com/in/suvarna-sanapathi-a08097190/) · [X](https://x.com/sanapathis1019) · [suvarnasanapathi2001@gmail.com](mailto:suvarnasanapathi2001@gmail.com)
