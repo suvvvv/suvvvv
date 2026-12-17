@@ -14,11 +14,11 @@ If you build benchmark tasks or RL environments, I'd like to check some of yours
 
 ## Open source
 
-56 merged pull requests in other people's projects. Some of them:
+59 merged pull requests in other people's projects. Some of them:
 
 | Project | What I fixed |
 |---|---|
-| [Hibernate ORM](https://github.com/hibernate/hibernate-orm/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (Java) | 9 fixes, including [queries that returned entities twice](https://github.com/hibernate/hibernate-orm/pull/14221) |
+| [Hibernate ORM](https://github.com/hibernate/hibernate-orm/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (Java) | 10 fixes, including [queries that returned entities twice](https://github.com/hibernate/hibernate-orm/pull/14221) |
 | [SmallRye Reactive Messaging](https://github.com/smallrye/smallrye-reactive-messaging/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (Java) | 2 fixes in the RabbitMQ connector, including [custom failure strategies that stopped working in 5.0](https://github.com/smallrye/smallrye-reactive-messaging/pull/3667) |
 | [JBang](https://github.com/jbangdev/jbang/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (Java) | 2 fixes, including [parallel downloads of the same file breaking the cache](https://github.com/jbangdev/jbang/pull/2790) |
 | [Embabel](https://github.com/embabel/embabel-agent/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (AI agents, Java) | 2 fixes in the tool loop, including [tool calls skipped before a direct result](https://github.com/embabel/embabel-agent/pull/2310) |
@@ -27,7 +27,7 @@ If you build benchmark tasks or RL environments, I'd like to check some of yours
 | [Weaviate Java client](https://github.com/weaviate/java-client/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) | 2 fixes, including [search filters that were ignored](https://github.com/weaviate/java-client/pull/651) |
 | [Supabase Auth](https://github.com/supabase/auth/pull/2807) (Go) | A crash when LinkedIn sign-in gives no email address |
 | [NATS Server](https://github.com/nats-io/nats-server/pull/8968) (Go) | CPU use on Windows was never reported above 100%, even with several cores |
-| [React Spectrum](https://github.com/adobe/react-spectrum/pull/11119) (Adobe, TypeScript) | A crash on triple-click in an empty token field |
+| [React Spectrum](https://github.com/adobe/react-spectrum/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (Adobe, TypeScript) | 2 fixes, including [a crash on triple-click in an empty token field](https://github.com/adobe/react-spectrum/pull/11119) |
 | [react-admin](https://github.com/marmelab/react-admin/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (TypeScript) | 4 fixes, including [default filters being ignored](https://github.com/marmelab/react-admin/pull/11491) |
 | [OneUptime](https://github.com/OneUptime/oneuptime/pulls?q=is%3Apr+author%3Asuvvvv+is%3Amerged) (TypeScript) | 23 pull requests, about 3,800 lines of unit tests |
 
